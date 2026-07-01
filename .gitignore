@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+logs/
+results/
+.ipynb_checkpoints/
+.vscode/
+saved_model/
